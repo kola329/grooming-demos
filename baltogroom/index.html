@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101118">
+  <meta name="description" content="Balto Groom — демонстрационный сайт грумера.">
+  <title>Balto Groom — Груминг</title>
+  <link rel="preload" href="../shared/manrope-800.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="../shared/style.css?v=grooming-pilot-v7">
+  <script src="../shared/app.js?v=5" defer></script>
+  <meta name="robots" content="noindex, nofollow">
+  <style>.hero-name{font-size:min(11.73vw,32svh,20rem)}.brand{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}.brand i{flex-shrink:0}</style>
+</head>
+<body>
+  <a class="skip" href="#services">К услугам</a>
+  <header class="top" id="top">
+    <a class="brand" href="#top" aria-label="Balto Groom, главная"><i></i>Balto Groom<span>Груминг</span></a>
+    <nav aria-label="Навигация">
+      <a href="#services">Услуги</a><a href="#about">О груминге</a><a href="#team">Грумер</a><a href="#location">Контакты</a>
+    </nav>
+    <a class="button top-cta" href="#booking">Оставить заявку</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Груминг: Balto Groom">
+      <div class="hero-sticky">
+        <div class="hero-scene">
+          <div class="hero-topline"><span>Груминг · Balto Groom</span><span>Демоверсия</span></div>
+          <div class="hero-name" aria-hidden="true">BALTO GROOM</div>
+          <span class="part part-mirror dental-object" aria-hidden="true"></span>
+          <span class="part part-aligner dental-object" aria-hidden="true"></span>
+          <span class="part part-handpiece dental-object" aria-hidden="true"></span>
+          <span class="part part-crown dental-object" aria-hidden="true"></span>
+          <div class="hero-message">
+            <h1 data-editable="headline">Уход за<br>питомцами.</h1>
+            <a class="button light" href="#services">Смотреть услуги</a>
+          </div>
+          <div class="hero-bottomline"><a href="#services"><b>↓</b> Услуги</a><span>Шерсть · Когти · Гигиена</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section catalog" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">Услуги и цены</p><h2>Что нужно<br><em>вашему питомцу?</em></h2></div>
+          <p>Выберите вид ухода. Подходящие процедуры и стоимость уточняются перед визитом.</p>
+        </div>
+        <div class="catalog-tabs" id="categories" role="group" aria-label="Направления сервиса"></div>
+        <div class="catalog-layout">
+          <div class="dial">
+            <div class="dial-ring" aria-hidden="true"></div>
+            <div class="dial-list" id="service-list" role="group" aria-label="Услуги"></div>
+            <div class="dial-controls">
+              <button class="round" id="prev-service" type="button" aria-label="Предыдущая услуга">↑</button>
+              <span id="dial-counter"></span>
+              <button class="round" id="next-service" type="button" aria-label="Следующая услуга">↓</button>
+            </div>
+          </div>
+          <article class="service-detail" id="service-detail" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="wrap split">
+          <div><p class="eyebrow">О груминге</p><h2>Уход в темпе<br><em>вашей кошки.</em></h2><a class="text-link" href="#team">О грумере</a></div>
+        <div>
+          <p class="about-intro" data-editable="about">Расскажите, как кошка переносит расчёсывание, прикосновения к лапам и поездки. Это поможет обсудить подходящий объём ухода.</p>
+          <div class="principle"><strong>Начинаем со знакомства</strong><p>Перед визитом можно обсудить характер кошки и её опыт груминга.</p></div>
+          <div class="principle"><strong>Обсуждаем процедуры</strong><p>Уход зависит от состояния шерсти и реакции кошки.</p></div>
+          <div class="principle"><strong>Продумываем уход дома</strong><p>Уточните, какой инструмент подойдёт для домашнего расчёсывания.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section documents" id="documents" aria-labelledby="certificates-title">
+      <div class="wrap">
+        <div class="section-head"><div><h2 id="certificates-title">Перед <em>визитом.</em></h2></div><p>Подготовьте переноску и вспомните, как кошка переносила предыдущий уход.</p></div>
+        <div class="doc-grid prep-grid"><article class="prep-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M8 12v4m4-4v4m4-4v4"/></svg><h3>Привычная переноска</h3><p>Положите внутрь знакомую подстилку, чтобы кошке было комфортнее в дороге.</p></article><article class="prep-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8" cy="10" r="1.5"/><path d="m21 16-5-5-6 8"/></svg><h3>Фото шерсти и колтунов</h3><p>Снимите проблемные места при дневном свете и отправьте фото грумеру.</p></article><article class="prep-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l1.6-3.2A7.5 7.5 0 1 1 20 11.5Z"/><path d="M9 11.5h7m-7 3h4"/></svg><h3>Что важно знать о кошке</h3><p>Расскажите, как она реагирует на расчёску, прикосновения к лапам и сушку.</p></article></div>
+      </div>
+    </section>
+
+    <section class="section team" id="team">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow">Грумер</p><h2>Balto Groom</h2></div><p>Контакт для связи указан ниже.</p></div>
+        <div class="team-grid" id="team-grid"></div>
+      </div>
+    </section>
+
+    
+
+    <section class="section booking" id="booking">
+      <div class="wrap split">
+        <div><p class="eyebrow">Демонстрационная запись</p><h2>Начнём со<br><em>знакомства.</em></h2><p>Выберите процедуру и расскажите о кошке. Для реальной записи перейдите в Telegram.</p><p class="muted">Вводите вымышленные данные. Это демонстрационная форма.</p></div>
+        <form id="booking-form">
+          <h3>Оставить заявку</h3>
+          <div class="selected-specialist" id="chosen-master" hidden><span></span><button type="button" class="text-link" id="remove-master">Убрать</button></div>
+          <div class="form-grid">
+            <label><span>Ваше имя</span><input name="name" required maxlength="80" placeholder="Как к вам обращаться?" autocomplete="off"></label>
+            <label><span>Телефон</span><input name="phone" type="tel" required maxlength="24" placeholder="+7 900 000-00-00" autocomplete="off" inputmode="tel"></label>
+            <label><span>Услуга</span><select name="service" id="booking-service"></select></label>
+            <label><span>Удобная дата <small>по желанию</small></span><input type="date" name="date" id="booking-date"></label>
+            <label class="full"><span>Расскажите о кошке <small>по желанию</small></span><textarea name="note" rows="2" maxlength="300" placeholder="Например, длинная шерсть и колтуны за ушами"></textarea></label>
+          </div>
+          <label class="check"><input type="checkbox" required><span>Согласен на сохранение тестовой заявки в этом браузере.</span></label>
+          <button class="button dark" type="submit">Оставить заявку</button>
+          <p class="form-help">Выбранная дата служит пожеланием. Заявка появляется в демо-админке.</p>
+          <div id="booking-status" role="status"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section location" id="location">
+  <div class="wrap grooming-contact">
+    <div><p class="eyebrow">Контакты</p><h2>Обсудим <em>уход.</em></h2>
+      <p>Уточните процедуры, стоимость и место встречи в Telegram.</p></div>
+    <a class="button dark" href="https://t.me/baltogroom" target="_blank" rel="noopener">Открыть Telegram</a>
+    <button id="route" hidden type="button" aria-expanded="false"></button><p id="route-info" hidden></p>
+  </div>
+</section>
+
+    <section class="section faq" id="faq">
+      <div class="wrap split">
+        <div><p class="eyebrow">Частые вопросы</p><h2>До первого<br><em>визита.</em></h2><a class="text-link" href="#booking">Перейти к записи</a></div>
+        <div class="faq-list">
+          <details><summary>Что сообщить перед визитом?</summary><p>Расскажите о возрасте кошки, состоянии шерсти и о том, как она переносит прикосновения.</p></details>
+          <details><summary>Что выбрать, если не знаю, какой уход нужен?</summary><p>Выберите «Нужна консультация». При необходимости приложите фото шерсти в переписке.</p></details>
+          <details><summary>Как узнать стоимость?</summary><p>Уточните стоимость в Telegram. Она зависит от состояния шерсти и объёма ухода.</p></details>
+          <details><summary>Как подготовить кошку к поездке?</summary><p>Возьмите устойчивую переноску с привычной подстилкой.</p></details>
+          <details><summary>Что делать, если кошка боится груминга?</summary><p>Сообщите об этом заранее. Расскажите, какие действия пугают кошку и был ли у неё опыт груминга.</p></details>
+          <details><summary>Форма сразу подтверждает визит?</summary><p>Нет. В демоверсии заявка сохраняется только в браузере. Для реальной записи откройте указанный контакт в Telegram.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top"><i></i>Balto Groom<span>Груминг</span></a>
+      <p>Неофициальный демосайт. Каталог показан для примера. Тестовые заявки хранятся в этом браузере.</p>
+      <button class="button footer-button" id="open-admin" type="button">Демо-админка</button>
+    </div>
+  </footer>
+
+  <dialog class="admin-dialog" id="admin" aria-labelledby="admin-title">
+    <div class="admin-shell">
+      <aside>
+        <p class="brand"><i></i>Balto Groom</p>
+        <p class="muted">Демо-админка</p>
+        <div class="admin-tabs" id="admin-tabs" role="group" aria-label="Разделы админки">
+          <button type="button" data-tab="requests">Заявки</button>
+          <button type="button" data-tab="prices">Цены</button>
+          <button type="button" data-tab="masters">Мастера</button>
+          <button type="button" data-tab="site">Тексты сайта</button>
+        </div>
+        <form method="dialog"><button class="text-link" type="submit">Вернуться на сайт</button></form>
+      </aside>
+      <div class="admin-main">
+        <div class="admin-head"><h2 id="admin-title"></h2><form method="dialog"><button class="round" aria-label="Закрыть админку">×</button></form></div>
+        <p class="muted">Данные сохраняются в этом браузере.</p>
+        <div id="admin-content"></div><p id="admin-status" role="status"></p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
